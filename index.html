@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShadowCore Gaming</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Orbitron', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f0f1a, #000);
+  color: white;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #00f7ff;
+  text-shadow: 0 0 15px #00f7ff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff00c8;
+  text-shadow: 0 0 10px #ff00c8;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 10%;
+  flex-direction: column;
+}
+
+.hero h1 {
+  font-size: 70px;
+  background: linear-gradient(90deg, #00f7ff, #ff00c8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glow 2s infinite alternate;
+}
+
+.hero p {
+  margin-top: 20px;
+  max-width: 600px;
+  opacity: 0.8;
+}
+
+.btn {
+  margin-top: 30px;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #00f7ff, #ff00c8);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px #ff00c8;
+}
+
+.games {
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.game-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 25px;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.game-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #00f7ff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 20px #00f7ff; }
+  to { text-shadow: 0 0 40px #ff00c8; }
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ShadowCore</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Games</a>
+    <a href="#">Tournaments</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>ENTER THE ARENA</h1>
+  <p>Welcome to ShadowCore Gaming — where legends are born and champions rise.</p>
+  <button class="btn">Join The Battle</button>
+</section>
+
+<section class="games">
+  <div class="game-card">
+    <h3>🔥 Warzone X</h3>
+    <p>High-intensity tactical battle royale.</p>
+  </div>
+  <div class="game-card">
+    <h3>⚔️ CyberStrike</h3>
+    <p>Futuristic 5v5 competitive shooter.</p>
+  </div>
+  <div class="game-card">
+    <h3>👑 Arena Clash</h3>
+    <p>Ultimate esports tournament platform.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 ShadowCore Gaming. All rights reserved.
+</footer>
+
+</body>
+</html>
